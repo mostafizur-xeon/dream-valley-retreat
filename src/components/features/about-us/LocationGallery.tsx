@@ -77,6 +77,7 @@ export default function LocationGallery() {
               ))}
             </div>
           </div>
+          
           <div className="flex flex-col gap-4 sm:flex-row">
             {bottomImages.map((image, index) => (
               <Tile
