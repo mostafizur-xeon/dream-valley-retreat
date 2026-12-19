@@ -1,0 +1,25 @@
+const baseUrl = process.env.NEXT_PUBLIC_API_URL;
+const user = baseUrl + "/user";
+const room = baseUrl + "/room";
+const booking = baseUrl + "/booking";
+const payment = baseUrl + "/payment";
+const admin = baseUrl + "/admin";
+
+export const signup = `${user}/signup`;
+export const login = `${user}/login`;
+export const verifyOtp = `${user}/verify-otp`;
+export const resendOtp = `${user}/resend-otp`;
+export const setPassword = `${user}/set-password`;
+export const contactUs = `${user}/save-contact-query`;
+export const getRooms = `${room}/get-rooms`;
+export const checkRoomAvailability = `${booking}/check-room-availability`;
+export const createBooking = `${booking}/create-booking`;
+export const myBookings = `${booking}/my-bookings`;
+export const initPayment = `${payment}/init-payment`;
+export const loyaltyPoints = "/booking/loyalty-points";
+export const downloadInvoice = "/payment/download-invoice";
+export const bookingByCode = `${booking}/my-booking`;
+export const logout = `${user}/logout`;
+export const review = `${booking}/review`;
+export const updateRooms = `${admin}/update-rooms`;
+export const genPresignedUrl = `${admin}/gen-presigned-url`;

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@theme inline {
+  --font-sans: var(--font-jakarta);
+  --font-jakarta: var(--font-jakarta);
+  --font-cormorant: var(--font-cormorant);
+  --font-geist-sans: var(--font-geist-sans);
+  --font-geist-mono: var(--font-geist-mono);
+}
+
+:root {
+  --page-background: #f3ede1;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+  min-height: 100%;
+  background-color: var(--page-background);
+}
+
+html {
+  font-family: var(--font-jakarta), sans-serif;
+}
